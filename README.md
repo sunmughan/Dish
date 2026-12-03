@@ -38,3 +38,11 @@ Desktop uses a persistent grouped sidebar. Tablet reduces density. Mobile remove
 npm install
 npm run dev
 ```
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
